@@ -28,8 +28,8 @@ class Queque < Formula
 
   desc "Natural language in; shell command out; you press enter"
   homepage "https://github.com/k-leumas/queque"
-  url "https://github.com/k-leumas/queque/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "b0a3c853452acb7304d808b5535ff674782a483b8914da79f7d622a5b57da755"
+  url "https://github.com/k-leumas/queque/archive/refs/tags/v0.12.1.tar.gz"
+  sha256 "c773ae7aafa9342666d631ff5fcbe7a4f26cd3a6bf5605de8f0a58077985fe2c"
 
   depends_on "jq"
   depends_on "node@24"
